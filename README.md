@@ -24,4 +24,6 @@ request here.
 | Governance | [GOV-001 EU AI Act](governance/eu-ai-act.md) | [https://santismm.com/en/governance/eu-ai-act](https://santismm.com/en/governance/eu-ai-act) |
 | Governance | [GOV-007 Human Oversight and Accountability Policy](governance/human-oversight-and-accountability-policy.md) | [https://santismm.com/en/governance/human-oversight-and-accountability-policy](https://santismm.com/en/governance/human-oversight-and-accountability-policy) |
 | Governance | [GOV-002 ISO/IEC 42001](governance/iso-42001.md) | [https://santismm.com/en/governance/iso-42001](https://santismm.com/en/governance/iso-42001) |
+| Governance | [GOV-009 MITRE ATLAS](governance/mitre-atlas.md) | [https://santismm.com/en/governance/mitre-atlas](https://santismm.com/en/governance/mitre-atlas) |
 | Governance | [GOV-003 NIST AI Risk Management Framework](governance/nist-ai-rmf.md) | [https://santismm.com/en/governance/nist-ai-rmf](https://santismm.com/en/governance/nist-ai-rmf) |
+| Governance | [GOV-008 OWASP Top 10 for LLM Applications](governance/owasp-llm-top10.md) | [https://santismm.com/en/governance/owasp-llm-top10](https://santismm.com/en/governance/owasp-llm-top10) |
